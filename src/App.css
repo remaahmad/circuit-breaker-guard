@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.state {
+  margin: 20px auto;
+  width: 200px;
+  padding: 15px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+}
+
+.closed {
+  background: green;
+}
+
+.open {
+  background: red;
+}
+
+.half {
+  background: orange;
+}
+
+h3 {
+  margin: 20px 0;
+}
+
+p {
+  margin: 10px 0;
+}
+
+.controls {
+  margin: 20px 0;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  background: #1976d2;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.alert {
+  margin-top: 20px;
+  padding: 15px;
+  background: #ffdddd;
+  border: 1px solid red;
+  color: red;
+  font-weight: bold;
+  border-radius: 8px;
+}
